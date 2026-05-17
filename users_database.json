@@ -1,0 +1,30 @@
+{
+  "6251161332": {
+    "user_id": 6251161332,
+    "username": "@Pythondevno",
+    "joined_channel": true,
+    "joined_group": true,
+    "verified": true,
+    "referrals": 0,
+    "referred_by": null,
+    "rank": "Bronze",
+    "vip_unlocked": false,
+    "daily_bonus_claimed": false,
+    "last_bonus_date": null,
+    "join_date": "2026-05-18T02:44:19.573600"
+  },
+  "6496624046": {
+    "user_id": 6496624046,
+    "username": "@Nexaidev",
+    "joined_channel": true,
+    "joined_group": true,
+    "verified": true,
+    "referrals": 0,
+    "referred_by": null,
+    "rank": "Bronze",
+    "vip_unlocked": false,
+    "daily_bonus_claimed": false,
+    "last_bonus_date": null,
+    "join_date": "2026-05-18T03:03:48.759375"
+  }
+}
