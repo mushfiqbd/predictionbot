@@ -396,16 +396,16 @@ async def callback_handler(event):
                 buttons=[Button.inline('🏠 Back to Dashboard', b'back_to_dashboard')]
             )
     
-    # Support
+# Support
     elif event.data == b'support':
         await event.edit(
             '📞 **Support**\n\n'
             'Contact us for any issues:\n\n'
-            '📧 WhatsApp: +8801788378436\n'
+            '📧 WhatsApp: +8801701259687\n'
             '🌐 Website: game9m.com\n\n'
             'Support Hours: 9 AM - 11 PM',
             buttons=[
-                [Button.url('💬 Message on WhatsApp', 'https://wa.me/8801788378436')],
+                [Button.url('💬 Message on WhatsApp', 'https://wa.me/8801701259687')],
                 [Button.inline('🏠 Back to Dashboard', b'back_to_dashboard')]
             ]
         )
